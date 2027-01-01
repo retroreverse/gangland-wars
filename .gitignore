@@ -1,0 +1,20 @@
+# Reference archives and extracted proprietary binaries/assets
+ref/
+
+# Build staging and outputs
+build/
+dist/
+*.OBJ
+*.obj
+*.EXE
+*.exe
+*.LIB
+*.lib
+*.MAP
+*.map
+*.LST
+*.lst
+
+# Python bytecode
+__pycache__/
+*.pyc

@@ -1,0 +1,7 @@
+# Preserve exact CRLF and CP437/DOS bytes in QuickBASIC source and batch files
+*.BAS -text
+*.bas -text
+*.INC -text
+*.inc -text
+*.BAT -text
+*.bat -text
